@@ -1,0 +1,127 @@
+# This file created by conda-build 24.7.1
+# meta.yaml template originally from:
+# C:\b\abs_afd1hjce19\clone\recipe, last modified Fri Sep 20 14:45:16 2024
+# ------------------------------------------------
+
+package:
+  name: conda-build
+  version: 24.9.0
+source:
+  sha256: bc5d358f422fadeac7ec8d8fed499be0ee2cd3815ba1ab9c89db2081eebe6deb
+  url: https://github.com/conda/conda-build/releases/download/24.9.0/conda-build-24.9.0.tar.gz
+build:
+  entry_points:
+    - conda-build = conda_build.cli.main_build:execute
+    - conda-convert = conda_build.cli.main_convert:execute
+    - conda-debug = conda_build.cli.main_debug:execute
+    - conda-develop = conda_build.cli.main_develop:execute
+    - conda-inspect = conda_build.cli.main_inspect:execute
+    - conda-metapackage = conda_build.cli.main_metapackage:execute
+    - conda-render = conda_build.cli.main_render:execute
+    - conda-skeleton = conda_build.cli.main_skeleton:execute
+  number: '0'
+  script: C:\\b\\abs_afd1hjce19\\croot\\conda-build_1726839930400\\_h_env\\python.exe
+    -m pip install . --no-deps --no-build-isolation -vv
+  string: py312haa95532_0
+requirements:
+  build: []
+  host:
+    - bzip2 1.0.8 h2bbff1b_6
+    - ca-certificates 2024.7.2 haa95532_0
+    - editables 0.3 py312haa95532_0
+    - expat 2.6.3 h5da7b33_0
+    - hatch-vcs 0.3.0 py312haa95532_1
+    - hatchling 1.21.1 py312haa95532_0
+    - libffi 3.4.4 hd77b12b_1
+    - openssl 3.0.15 h827c3e9_0
+    - packaging 24.1 py312haa95532_0
+    - pathspec 0.10.3 py312haa95532_0
+    - pip 24.2 py312haa95532_0
+    - pluggy 1.0.0 py312haa95532_1
+    - python 3.12.5 h14ffc60_1
+    - setuptools 75.1.0 py312haa95532_0
+    - setuptools-scm 8.1.0 py312haa95532_0
+    - sqlite 3.45.3 h2bbff1b_0
+    - tk 8.6.14 h0416ee5_0
+    - trove-classifiers 2023.10.18 py312haa95532_0
+    - tzdata 2024a h04d1e81_0
+    - vc 14.40 h2eaa2aa_1
+    - vs2015_runtime 14.40.33807 h98bb1dd_1
+    - wheel 0.44.0 py312haa95532_0
+    - xz 5.4.6 h8cc25b3_1
+    - zlib 1.2.13 h8cc25b3_1
+  run:
+    - beautifulsoup4
+    - chardet
+    - conda >=23.7.0
+    - conda-index >=0.4.0
+    - conda-package-handling >=2.2.0
+    - filelock
+    - frozendict >=2.4.2
+    - jinja2
+    - jsonschema >=4.19
+    - m2-patch >=2.6
+    - menuinst >=2
+    - packaging
+    - pkginfo
+    - psutil
+    - py-lief
+    - python >=3.12,<3.13.0a0
+    - python-libarchive-c
+    - pytz
+    - pyyaml
+    - requests
+    - tqdm
+  run_constrained:
+    - conda-verify >=3.1.0
+test:
+  commands:
+    - python -m pip check
+    - conda --help
+    - conda build --help
+    - conda convert --help
+    - conda develop --help
+    - conda inspect --help
+    - conda metapackage --help
+    - conda render --help
+    - conda skeleton --help
+    - conda debug --help
+    - conda-build --help
+    - conda-convert --help
+    - conda-develop --help
+    - conda-inspect --help
+    - conda-metapackage --help
+    - conda-render --help
+    - conda-skeleton --help
+    - conda-debug --help
+  imports:
+    - conda_build
+    - conda_build.index
+  requires:
+    - pip
+    - setuptools <75.1.0
+about:
+  description: 'Conda-build contains commands and tools to allow you to build your
+    own
+
+    packages for conda.
+
+    '
+  dev_url: https://github.com/conda/conda-build
+  doc_url: https://docs.conda.io/projects/conda-build/en/latest/
+  home: https://github.com/conda/conda-build
+  license: BSD-3-Clause
+  license_family: BSD
+  license_file: LICENSE
+  summary: tools for building conda packages
+extra:
+  copy_test_source_files: true
+  final: true
+  flow_run_id: af169534-c566-4be8-aed7-613ffd13b1dd
+  remote_url: git@github.com:AnacondaRecipes/conda-build-feedstock.git
+  sha: c51b69d48f567f966cbf905341fee29eab9e9ead
+  skip-lints:
+    - build_tools_must_be_in_build
+    - missing_pip_check
+    - patch_unnecessary
+    - python_build_tool_in_run
